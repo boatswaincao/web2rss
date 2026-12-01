@@ -8,11 +8,23 @@
     <title>Jorge Cortes&#39; webpage</title>
     <link>http://terrano.ucsd.edu/jorge/publications/index.html</link>
     <description>Latest items from http://terrano.ucsd.edu/jorge/publications/index.html</description>
-    <pubDate>Sat, 10 Oct 2026 15:53:57 -0000</pubDate>
+    <pubDate>Sat, 14 Nov 2026 19:24:28 -0000</pubDate>
     <item>
       <title>Construction of universal safe stabilizing formulas with weighted centroid methodology</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp232.html</link>
+      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp234.html</link>
       <description>P. Ong, M. H. Cohen, A. D. Ames, J. Cortés IEEE Transactions on Automatic Control, submitted</description>
+      <guid isPermaLink="false">1xmethj</guid>
+    </item>
+    <item>
+      <title>Constructive safety for second-order systems and application to autonomous robot navigation in unknown environments</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp233.html</link>
+      <description>M. Amani, M. Alyaseen, Z. Dai, B. Lee, J. Cortés, N. Atanasov IEEE Robotics and Automation Letters, submitted</description>
+      <guid isPermaLink="false">f5wxvb</guid>
+    </item>
+    <item>
+      <title>Learning infinite context windows in recurrent architectures via spatial neural computing</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp232.html</link>
+      <description>A. Salvador-Pomarol, A. N. Montanari, E. K. Miller, A. E. Motter, J. Cortés Transactions on Machine Learning Research, submitted</description>
       <guid isPermaLink="false">pqjozg</guid>
     </item>
     <item>
@@ -297,20 +309,8 @@
       <description>S. Liu, J. Cortés, S. Martínez IEEE Transactions on Control of Network Systems 12 (1) (2025), 1125-1136</description>
       <guid isPermaLink="false">1ccssy3</guid>
     </item>
-    <item>
-      <title>Continuity and boundedness of minimum-norm CBF-safe controllers</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp177.html</link>
-      <description>M. Alyaseen, N. Atanasov, J. Cortés IEEE Transactions on Automatic Control 70 (6) (2025), 4148-4154</description>
-      <guid isPermaLink="false">11o73kx</guid>
-    </item>
-    <item>
-      <title>Sufficient conditions for oscillations in competitive linear-threshold brain networks</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp176.html</link>
-      <description>M. McCreesh, T. Menara, J. Cortés IEEE Control Systems Letters 7 (2023), 2886-2891</description>
-      <guid isPermaLink="false">1txlaqy</guid>
-    </item>
     <generator>html2rss V. 0.36.2 (scrapers: AutoSource::SemanticHtml (50))</generator>
     <ttl>360</ttl>
-    <dc:date>2026-10-10T15:53:57Z</dc:date>
+    <dc:date>2026-11-14T19:24:28Z</dc:date>
   </channel>
 </rss>
