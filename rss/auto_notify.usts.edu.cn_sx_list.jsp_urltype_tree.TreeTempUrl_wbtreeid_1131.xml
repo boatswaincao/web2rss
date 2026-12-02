@@ -9,13 +9,7 @@
     <link>https://notify.usts.edu.cn/sx_list.jsp?urltype=tree.TreeTempUrl&amp;wbtreeid=1131</link>
     <description>Latest items from https://notify.usts.edu.cn/sx_list.jsp?urltype=tree.TreeTempUrl&amp;wbtreeid=1131</description>
     <language>zh</language>
-    <pubDate>Tue, 01 Dec 2026 00:52:43 +0000</pubDate>
-    <item>
-      <title>省·政·协 戏曲走近大学生: 昆剧《竹林三昧》观演创作谈</title>
-      <link>https://notify.usts.edu.cn/info/1131/17170.htm</link>
-      <description>【敬文书院】 2026-11-18</description>
-      <guid isPermaLink="false">zj0bek</guid>
-    </item>
+    <pubDate>Wed, 02 Dec 2026 14:19:04 +0000</pubDate>
     <item>
       <title>知行讲堂: 名园流芳 致远相通——苏州园林的保护利用与国际交流</title>
       <link>https://notify.usts.edu.cn/info/1131/17203.htm</link>
@@ -23,10 +17,16 @@
       <guid isPermaLink="false">qgo4az</guid>
     </item>
     <item>
-      <title>希文论坛: 第六十讲 青年如何讲述城市：短视频微叙事中的苏州</title>
-      <link>https://notify.usts.edu.cn/info/1131/17171.htm</link>
-      <description>【文学院】 2026-11-13</description>
-      <guid isPermaLink="false">1gejx1t</guid>
+      <title>AI时代城市空间的变化趋势与柔性规划响应——基于流-场空间重构的视角</title>
+      <link>https://notify.usts.edu.cn/info/1131/17217.htm</link>
+      <description>【建筑与城市规划学院】 2026-12-10</description>
+      <guid isPermaLink="false">177zsu</guid>
+    </item>
+    <item>
+      <title>数苑讲坛: 第四十一讲：科学计算与人工智能前沿研讨会专题报告</title>
+      <link>https://notify.usts.edu.cn/info/1131/17211.htm</link>
+      <description>【数学科学学院】 2026-12-05</description>
+      <guid isPermaLink="false">13l8ids</guid>
     </item>
     <item>
       <title>苏商大讲堂——科技商学融合：新一轮科技革命下的中国经济高质量发展新范式</title>
@@ -53,10 +53,10 @@
       <guid isPermaLink="false">w0bn60</guid>
     </item>
     <item>
-      <title>地理空间人工智能（GeoAI）：概述与研究前沿</title>
-      <link>https://notify.usts.edu.cn/info/1131/17173.htm</link>
-      <description>【地理科学与测绘工程学院】 2026-11-18</description>
-      <guid isPermaLink="false">1isdm4r</guid>
+      <title>基于地理相似性的土壤空间推测方法研究</title>
+      <link>https://notify.usts.edu.cn/info/1131/17212.htm</link>
+      <description>【地理科学与测绘工程学院】 2026-12-4</description>
+      <guid isPermaLink="false">1kjvhlz</guid>
     </item>
     <item>
       <title>至恒土木讲坛第37期：海上升压站地震动力特性及抗震安全评价</title>
@@ -88,14 +88,8 @@
       <description>【音乐学院】 2026-11-20</description>
       <guid isPermaLink="false">31jfpu</guid>
     </item>
-    <item>
-      <title>知化润生论坛: 癌细胞表面负电荷特性的发现与应用</title>
-      <link>https://notify.usts.edu.cn/info/1131/17168.htm</link>
-      <description>【化学与生命科学学院】 2026-11-13</description>
-      <guid isPermaLink="false">5zclxw</guid>
-    </item>
-    <generator>html2rss V. 0.36.2 (scrapers: AutoSource::SemanticHtml (14))</generator>
+    <generator>html2rss V. 0.37.0 (scrapers: AutoSource::SemanticHtml (13))</generator>
     <ttl>360</ttl>
-    <dc:date>2026-12-01T00:52:43.606127+00:00</dc:date>
+    <dc:date>2026-12-02T14:19:04.505112+00:00</dc:date>
   </channel>
 </rss>
