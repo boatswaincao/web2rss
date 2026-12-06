@@ -6,7 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:76529357699500032+userId:71370844472670208</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 00:23:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:56:26 +0000</lastBuildDate>
     <item>
       <title>Bridge app-to-network diagnostics with Network Services Monitoring</title>
       <link>https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics</link>
