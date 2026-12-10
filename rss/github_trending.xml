@@ -6,7 +6,7 @@
     <description>Latest posts from https://github.com/trending. follow.is: None</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 14:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:08:58 +0000</lastBuildDate>
     <item>
       <title>elastic /elasticsearch | Java | N/A</title>
       <link>https://github.com/elastic/elasticsearch</link>
@@ -30,7 +30,7 @@
     <item>
       <title>langbot-app /LangBot | Python | N/A</title>
       <link>https://github.com/langbot-app/LangBot</link>
-      <description>Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow</description>
+      <description>Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
     </item>
     <item>
       <title>PurpleDoubleD /locally-uncensored | TypeScript | N/A</title>
@@ -66,11 +66,6 @@
       <title>magnitudedev /magnitude | Rust | N/A</title>
       <link>https://github.com/magnitudedev/magnitude</link>
       <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-    </item>
-    <item>
-      <title>ChromeDevTools /chrome-devtools-mcp | TypeScript | N/A</title>
-      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-      <description>Chrome DevTools for coding agents</description>
     </item>
   </channel>
 </rss>
