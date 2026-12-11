@@ -6,7 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:76529357699500032+userId:71370844472670208</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 21:08:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:21:24 +0000</lastBuildDate>
     <item>
       <title>Building Twist, a multimodal content understanding platform</title>
       <link>https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale</link>
@@ -30,7 +30,7 @@
     <item>
       <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
       <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework</link>
-      <description>Threat IntelligenceFrom Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only FrameworkBy Google Threat Intelligence Group  • 53-minute read</description>
+      <description>Threat IntelligenceFrom Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only FrameworkBy Google Threat Intelligence Group  • 54-minute read</description>
     </item>
     <item>
       <title>How to make your agentic workloads in BigQuery cost-effective with fluid scaling</title>
