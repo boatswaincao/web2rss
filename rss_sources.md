@@ -8,6 +8,5 @@ https://boatswaincao.github.io/web2rss/rss/auto_kxjst.jiangsu.gov.cn_col_col8254
 https://boatswaincao.github.io/web2rss/rss/auto_terrano.ucsd.edu_jorge_.xml
 https://boatswaincao.github.io/web2rss/rss/auto_www.mathworks.com_videos_tech-talks_controls.html.xml
 https://boatswaincao.github.io/web2rss/rss/auto_jshrss.jiangsu.gov.cn_col_col78506_index.html.xml
-https://boatswaincao.github.io/web2rss/rss/auto_kjcyc.usts.edu.cn_index_tzgg.htm.xml
 https://boatswaincao.github.io/web2rss/rss/auto_blog.sciencenet.cn_home.php_mod_space_uid_45_do_blog_view_me_from_space.xml
 ```
