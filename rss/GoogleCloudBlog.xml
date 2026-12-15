@@ -6,17 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:76529357699500032+userId:71370844472670208</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 11:55:17 +0000</lastBuildDate>
-    <item>
-      <title>Decision models in ADK</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk</link>
-      <description>Developers &amp; PractitionersDecision models in ADKBy Yuhan Gao • 9-minute read</description>
-    </item>
-    <item>
-      <title>From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
-      <link>https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework</link>
-      <description>Threat IntelligenceFrom Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only FrameworkBy Google Threat Intelligence Group  • 54-minute read</description>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 09:04:18 +0000</lastBuildDate>
     <item>
       <title>How to make your agentic workloads in BigQuery cost-effective with fluid scaling</title>
       <link>https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling</link>
@@ -26,6 +16,16 @@
       <title>Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads</title>
       <link>https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools</link>
       <description>Data AnalyticsDataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloadsBy Efesa Origbo • 6-minute read</description>
+    </item>
+    <item>
+      <title>What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster</link>
+      <description>Data AnalyticsWhat's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge dataBy Snehanshu Shah • 6-minute read</description>
+    </item>
+    <item>
+      <title>Securing the agentic era against complex threats</title>
+      <link>https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats</link>
+      <description>Public SectorSecuring the agentic era against complex threatsBy Ron Bushar • 3-minute read</description>
     </item>
     <item>
       <title>What’s new with Google Data Cloud</title>
@@ -53,9 +53,9 @@
       <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
     </item>
     <item>
-      <title>Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding</title>
-      <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding</link>
-      <description>Developers &amp; PractitionersDesigning Better Loops: How to Build Reliable Guardrails for Multi-Agent CodingBy Joe Shirey • 10-minute read</description>
+      <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits</link>
+      <description>Data AnalyticsUnder the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commitsBy Tom Stepp • 8-minute read</description>
     </item>
   </channel>
 </rss>
