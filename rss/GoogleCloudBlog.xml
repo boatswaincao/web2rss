@@ -6,27 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:76529357699500032+userId:71370844472670208</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 09:04:18 +0000</lastBuildDate>
-    <item>
-      <title>How to make your agentic workloads in BigQuery cost-effective with fluid scaling</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling</link>
-      <description>Data AnalyticsHow to make your agentic workloads in BigQuery cost-effective with fluid scalingBy Vinay Balasubramaniam • 5-minute read</description>
-    </item>
-    <item>
-      <title>Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools</link>
-      <description>Data AnalyticsDataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloadsBy Efesa Origbo • 6-minute read</description>
-    </item>
-    <item>
-      <title>What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data</title>
-      <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster</link>
-      <description>Data AnalyticsWhat's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge dataBy Snehanshu Shah • 6-minute read</description>
-    </item>
-    <item>
-      <title>Securing the agentic era against complex threats</title>
-      <link>https://cloud.google.com/blog/topics/public-sector/securing-the-agentic-era-against-complex-threats</link>
-      <description>Public SectorSecuring the agentic era against complex threatsBy Ron Bushar • 3-minute read</description>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 04:30:07 +0000</lastBuildDate>
     <item>
       <title>What’s new with Google Data Cloud</title>
       <link>https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud</link>
@@ -53,9 +33,29 @@
       <description>Inside Google CloudWhat’s new with Google CloudBy Google Cloud Content &amp; Editorial  • 54-minute read</description>
     </item>
     <item>
+      <title>Why “fast wrong answers” break autonomous AI — and the right approach to fix it</title>
+      <link>https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it</link>
+      <description>Media &amp; EntertainmentWhy “fast wrong answers” break autonomous AI — and the right approach to fix itBy John Abel • 10-minute read</description>
+    </item>
+    <item>
+      <title>GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</title>
+      <link>https://cloud.google.com/blog/products/networking/gke-granular-nat</link>
+      <description>NetworkingGKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleetsBy Udit Bhatia • 3-minute read</description>
+    </item>
+    <item>
       <title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
       <link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits</link>
       <description>Data AnalyticsUnder the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commitsBy Tom Stepp • 8-minute read</description>
+    </item>
+    <item>
+      <title>From Lean to everyday QA: Formal methods for technical docs</title>
+      <link>https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs</link>
+      <description>Developers &amp; PractitionersFrom Lean to everyday QA: Formal methods for technical docsBy Karl Weinmeister • 11-minute read</description>
+    </item>
+    <item>
+      <title>Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
+      <link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud</link>
+      <description>Data AnalyticsQuery Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skillsBy Sarthak Ganguly • 9-minute read</description>
     </item>
   </channel>
 </rss>
