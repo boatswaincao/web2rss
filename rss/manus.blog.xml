@@ -6,205 +6,7 @@
     <description>Latest posts from https://manus.im/zh-cn/blog. follow.is: None</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 24 Jul 2026 02:54:52 +0000</lastBuildDate>
-    <item>
-      <title>Manus对比Canva：AI幻灯片制作代理与视觉设计工具的比较</title>
-      <link>https://manus.im/zh-cn/blog/vs-canva</link>
-      <description>Manus对比Canva：AI幻灯片制作代理与视觉设计工具的比较</description>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Manus AI与Gamma AI：2025年AI演示工具对比</title>
-      <link>https://manus.im/zh-cn/blog/vs-gamma</link>
-      <description>Manus AI与Gamma AI：2025年AI演示工具对比</description>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>教育用AI演示工具：每位教师都应该尝试的5大工具</title>
-      <link>https://manus.im/zh-cn/blog/presentation-tools-for-education</link>
-      <description>教育用AI演示工具：每位教师都应该尝试的5大工具</description>
-      <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI 能制作 PowerPoint 幻灯片吗？Manus 如何结合上下文构建演示文稿</title>
-      <link>https://manus.im/zh-cn/blog/can-manus-create-slides</link>
-      <description>AI 能制作 PowerPoint 幻灯片吗？Manus 如何结合上下文构建演示文稿</description>
-      <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lovable vs. Replit vs. Manus：终极 AI 网站构建器对比（2026）</title>
-      <link>https://manus.im/zh-cn/blog/lovable-vs-replit-vs-manus</link>
-      <description>Lovable vs. Replit vs. Manus：终极 AI 网站构建器对比（2026）</description>
-      <pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年最佳网站构建器：哪款适合您</title>
-      <link>https://manus.im/zh-cn/blog/best-website-builder</link>
-      <description>2026 年最佳网站构建器：哪款适合您</description>
-      <pubDate>Fri, 19 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年 7 个最佳 ChatGPT 替代品</title>
-      <link>https://manus.im/zh-cn/blog/best-chatgpt-alternatives</link>
-      <description>2026 年 7 个最佳 ChatGPT 替代品</description>
-      <pubDate>Fri, 26 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>十大最佳AI编码工具：2026年开发者的终极工具包</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-coding-assistant-tools</link>
-      <description>十大最佳AI编码工具：2026年开发者的终极工具包</description>
-      <pubDate>Fri, 26 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年适合每种写作任务的 8 大最佳 AI 文本生成器（已测试）</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-text-generator</link>
-      <description>2026 年适合每种写作任务的 8 大最佳 AI 文本生成器（已测试）</description>
-      <pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年十大最佳AI视频生成器（测试及比较）</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-video-generator</link>
-      <description>2026年十大最佳AI视频生成器（测试及比较）</description>
-      <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI网站构建工具能否帮助您快速创建专业网站？</title>
-      <link>https://manus.im/zh-cn/blog/ai-website-builders-professional-sites</link>
-      <description>AI网站构建工具能否帮助您快速创建专业网站？</description>
-      <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我作为一个非技术人员尝试了5个氛围编码工具。这是我的真实体验。</title>
-      <link>https://manus.im/zh-cn/blog/vibe-coding-tools-non-coder-review</link>
-      <description>我作为一个非技术人员尝试了5个氛围编码工具。这是我的真实体验。</description>
-      <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>电子邮件自动化和AI写作工具究竟擅长什么</title>
-      <link>https://manus.im/zh-cn/blog/email-automation-ai-writing-tools</link>
-      <description>电子邮件自动化和AI写作工具究竟擅长什么</description>
-      <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年 10 大 Vibe 编程工具</title>
-      <link>https://manus.im/zh-cn/blog/best-vibe-coding-tools</link>
-      <description>2026 年 10 大 Vibe 编程工具</description>
-      <pubDate>Fri, 23 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年5个最佳AI图像生成器（我测试了所有）</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-image-generator</link>
-      <description>2026年5个最佳AI图像生成器（我测试了所有）</description>
-      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年12款最佳免费AI演示文稿制作工具（测试与排名）</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-presentation-makers</link>
-      <description>2026年12款最佳免费AI演示文稿制作工具（测试与排名）</description>
-      <pubDate>Fri, 06 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年最佳 B2B 销售演示 AI 工具（测试与比较）</title>
-      <link>https://manus.im/zh-cn/blog/best-b2b-sales-presentations-tools</link>
-      <description>2026 年最佳 B2B 销售演示 AI 工具（测试与比较）</description>
-      <pubDate>Fri, 06 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年 7 个最佳 AI 登陆页面生成器（测试和比较）</title>
-      <link>https://manus.im/zh-cn/blog/best-landing-page-generator</link>
-      <description>2026 年 7 个最佳 AI 登陆页面生成器（测试和比较）</description>
-      <pubDate>Fri, 06 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Manus vs Synthesia：哪个视频生成器适合您？</title>
-      <link>https://manus.im/zh-cn/blog/manus-vs-synthesia</link>
-      <description>Manus vs Synthesia：哪个视频生成器适合您？</description>
-      <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年最佳AI代码审查工具</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-tools-for-code-review</link>
-      <description>2026年最佳AI代码审查工具</description>
-      <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年你不能错过的 12 款最佳 AI 生产力工具</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-productivity-tools</link>
-      <description>2026 年你不能错过的 12 款最佳 AI 生产力工具</description>
-      <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年最佳免费 PDF 转 PPT 转换器（测试与比较）</title>
-      <link>https://manus.im/zh-cn/blog/free-pdf-to-ppt-converters</link>
-      <description>2026 年最佳免费 PDF 转 PPT 转换器（测试与比较）</description>
-      <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我测试了 Google Veo 3，这是我的诚实评测</title>
-      <link>https://manus.im/zh-cn/blog/veo3-video-review</link>
-      <description>我测试了 Google Veo 3，这是我的诚实评测</description>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年12款最佳文本转视频AI工具（排名与测试）</title>
-      <link>https://manus.im/zh-cn/blog/best-text-to-video-ai</link>
-      <description>2026年12款最佳文本转视频AI工具（排名与测试）</description>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我们测试了 8 个工具，找出 2026 年最佳免费 AI 作品集制作工具</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-portfolio-makers</link>
-      <description>我们测试了 8 个工具，找出 2026 年最佳免费 AI 作品集制作工具</description>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026年十大最佳AI视频编辑软件</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-video-editing-software</link>
-      <description>2026年十大最佳AI视频编辑软件</description>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年最佳 AI 应用构建工具——我们测试了 7 个平台，使用相同的提示</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-app-builders</link>
-      <description>2026 年最佳 AI 应用构建工具——我们测试了 7 个平台，使用相同的提示</description>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>9个最佳AI电子商务网站构建器</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-ecommerce-website-builders</link>
-      <description>9个最佳AI电子商务网站构建器</description>
-      <pubDate>Tue, 10 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>你应该选择哪个AI Agent：OpenClaw还是Manus Desktop</title>
-      <link>https://manus.im/zh-cn/blog/openclaw-vs-manus-desktop</link>
-      <description>你应该选择哪个AI Agent：OpenClaw还是Manus Desktop</description>
-      <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年桌面上 5 大 AI Agent</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-agents-for-desktop</link>
-      <description>2026 年桌面上 5 大 AI Agent</description>
-      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我为中小企业测试了 5 款 AI Agent(这是真正有效的)</title>
-      <link>https://manus.im/zh-cn/blog/best-ai-agents-for-small-business</link>
-      <description>我为中小企业测试了 5 款 AI Agent(这是真正有效的)</description>
-      <pubDate>Fri, 24 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 年 5 大最佳 Replit 替代方案:我测试 AI 应用构建器的真实体验</title>
-      <link>https://manus.im/zh-cn/blog/best-replit-alternatives</link>
-      <description>2026 年 5 大最佳 Replit 替代方案:我测试 AI 应用构建器的真实体验</description>
-      <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Manus正在招聘！</title>
-      <link>https://manus.im/zh-cn/blog/manus-is-hiring</link>
-      <description>Manus正在招聘！</description>
-      <pubDate>Fri, 13 Jun 2025 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 15:42:09 +0000</lastBuildDate>
     <item>
       <title>过去三个月我们所见证的。以及我们对未来的展望。</title>
       <link>https://manus.im/zh-cn/blog/what-we-saw-in-the-past-three-months-and-what-we-see-in-the-future</link>
@@ -236,9 +38,9 @@
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Manus for Slack：更智能地协作</title>
+      <title>Slack 版 Manus：更智能地协作</title>
       <link>https://manus.im/zh-cn/blog/manus-slack-integration</link>
-      <description>Manus for Slack：更智能地协作</description>
+      <description>Slack 版 Manus：更智能地协作</description>
       <pubDate>Fri, 31 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -254,15 +56,21 @@
       <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>AI 能制作 PowerPoint 幻灯片吗？Manus 如何结合上下文构建演示文稿</title>
+      <link>https://manus.im/zh-cn/blog/can-manus-create-slides</link>
+      <description>AI 能制作 PowerPoint 幻灯片吗？Manus 如何结合上下文构建演示文稿</description>
+      <pubDate>Fri, 14 Nov 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>隆重推出 Manus 浏览器操作员</title>
       <link>https://manus.im/zh-cn/blog/manus-browser-operator</link>
       <description>隆重推出 Manus 浏览器操作员</description>
       <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Manus 与微软携手，解锁 Agent 助理新应用空间</title>
+      <title>Manus 宣布与 Microsoft 合作，为其个人 AI 拓展更广泛的应用场景</title>
       <link>https://manus.im/zh-cn/blog/manus-microsoft-agent365</link>
-      <description>Manus 与微软携手，解锁 Agent 助理新应用空间</description>
+      <description>Manus 宣布与 Microsoft 合作，为其个人 AI 拓展更广泛的应用场景</description>
       <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -380,12 +188,6 @@
       <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>初学者提示：开始使用 Manus</title>
-      <link>https://manus.im/zh-cn/blog/manus-beginner-prompts</link>
-      <description>初学者提示：开始使用 Manus</description>
-      <pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>介绍项目技能：将您的团队专业知识转化为可重复使用的资产</title>
       <link>https://manus.im/zh-cn/blog/manus-project-skills</link>
       <description>介绍项目技能：将您的团队专业知识转化为可重复使用的资产</description>
@@ -396,12 +198,6 @@
       <link>https://manus.im/zh-cn/blog/manus-agents-telegram</link>
       <description>在您的聊天中引入 Manus：您的个人 Agent，随时随地</description>
       <pubDate>Mon, 16 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title># 在 30 分钟内构建您的 AI 邮件支持 Agent</title>
-      <link>https://manus.im/zh-cn/blog/email-agent-tutorial</link>
-      <description># 在 30 分钟内构建您的 AI 邮件支持 Agent</description>
-      <pubDate>Mon, 23 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>首封年度信 - Mens et Manus. 序章</title>
@@ -446,22 +242,10 @@
       <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>如何为品牌拍摄编写 AI 图像提示词</title>
-      <link>https://manus.im/zh-cn/blog/prompts-for-brands</link>
-      <description>如何为品牌拍摄编写 AI 图像提示词</description>
-      <pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Manus Slides 推出 GPT Image 2</title>
       <link>https://manus.im/zh-cn/blog/manus-gpt-image-2</link>
       <description>Manus Slides 推出 GPT Image 2</description>
       <pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>我使用 Manus 把收件箱变成了推介幻灯片和可视化仪表板。方法如下。</title>
-      <link>https://manus.im/zh-cn/blog/deep-dive-gmail-gcal-connector</link>
-      <description>我使用 Manus 把收件箱变成了推介幻灯片和可视化仪表板。方法如下。</description>
-      <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Cloud Computer 介绍：降低构建门槛</title>
@@ -516,12 +300,6 @@
       <link>https://manus.im/zh-cn/blog/manus-similarweb-upgrade</link>
       <description>Manus 与 Similarweb 深度结合：分析竞争对手增长背后的关键词、引荐与页面</description>
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Drive 承载上下文。Manus 执行接下来的所有步骤。</title>
-      <link>https://manus.im/zh-cn/blog/deep-dive-google-drive-connector</link>
-      <description>Google Drive 承载上下文。Manus 执行接下来的所有步骤。</description>
-      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>竞争研究中最低调的强力操作：将 Similarweb 接入 Manus</title>
@@ -608,12 +386,6 @@
       <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>我如何用 Website Builder 把一个课程页面变成一项课程业务</title>
-      <link>https://manus.im/zh-cn/blog/build-a-course-business-with-manus-web-builder</link>
-      <description>我如何用 Website Builder 把一个课程页面变成一项课程业务</description>
-      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>介绍托管模式:让服务器匹配你的项目</title>
       <link>https://manus.im/zh-cn/blog/manus-hosting-web-builder</link>
       <description>介绍托管模式:让服务器匹配你的项目</description>
@@ -650,16 +422,112 @@
       <pubDate>Fri, 17 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>隆重推出 Plan Mode：与 Manus 协作的全新方式</title>
-      <link>https://manus.im/zh-cn/blog/manus-plan-mode</link>
-      <description>隆重推出 Plan Mode：与 Manus 协作的全新方式</description>
-      <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
+      <title>使用 Manus 构建、迁移并运行您的 Supabase 数据库</title>
+      <link>https://manus.im/zh-cn/blog/manus-supabase-connector</link>
+      <description>使用 Manus 构建、迁移并运行您的 Supabase 数据库</description>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Manus 加入 Meta，开启新一轮探索</title>
-      <link>https://manus.im/zh-cn/blog/manus-joins-meta-for-next-era-of-innovation</link>
-      <description>Manus 加入 Meta，开启新一轮探索</description>
-      <pubDate>Mon, 29 Dec 2025 00:00:00 +0000</pubDate>
+      <title>隆重推出 Manus 上的 ElevenLabs:一次对话,让你的创意开口说话</title>
+      <link>https://manus.im/zh-cn/blog/elevenlabs-connector</link>
+      <description>隆重推出 Manus 上的 ElevenLabs:一次对话,让你的创意开口说话</description>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>致 Manus 用户的一封信</title>
+      <link>https://manus.im/zh-cn/blog/a-note-to-our-users</link>
+      <description>致 Manus 用户的一封信</description>
+      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 恢复独立运营</title>
+      <link>https://manus.im/zh-cn/blog/manus-resumes-independent-operations</link>
+      <description>Manus 恢复独立运营</description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>癌症夺走了他的声带,她为弟弟构建了一个声音</title>
+      <link>https://manus.im/zh-cn/blog/wally</link>
+      <description>癌症夺走了他的声带,她为弟弟构建了一个声音</description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>扩大实用 AI 学习的普及范围</title>
+      <link>https://manus.im/zh-cn/blog/learn-ai-with-manus</link>
+      <description>扩大实用 AI 学习的普及范围</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 2.0 正式发布</title>
+      <link>https://manus.im/zh-cn/blog/introducing-manus-2-0</link>
+      <description>Manus 2.0 正式发布</description>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>隆重推出 Manus Flex：在 Manus 工作区中使用您自己的 API 密钥</title>
+      <link>https://manus.im/zh-cn/blog/introducing-manus-flex</link>
+      <description>隆重推出 Manus Flex：在 Manus 工作区中使用您自己的 API 密钥</description>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>隆重推出 Game Dev：让每个人都能做出自己想玩的游戏</title>
+      <link>https://manus.im/zh-cn/blog/introducing-game-developer</link>
+      <description>隆重推出 Game Dev：让每个人都能做出自己想玩的游戏</description>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>推出 Manus 2.0 视频编辑器：人人都能制作值得分享的视频</title>
+      <link>https://manus.im/zh-cn/blog/introducing-video-editor</link>
+      <description>推出 Manus 2.0 视频编辑器：人人都能制作值得分享的视频</description>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 与 OPPO 合作，将 Agent AI 体验带到智能手机</title>
+      <link>https://manus.im/zh-cn/blog/manus-partners-oppo</link>
+      <description>Manus 与 OPPO 合作，将 Agent AI 体验带到智能手机</description>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How This Boston Startup Is Giving Demolition Waste a Second Life</title>
+      <link>https://manus.im/zh-cn/blog/circa-builds-customer-story</link>
+      <description>How This Boston Startup Is Giving Demolition Waste a Second Life</description>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>用 Manus 重建 Manus：什么变了，什么出了问题，以及我们现在如何工作</title>
+      <link>https://manus.im/zh-cn/blog/rebuilding-manus-with-manus</link>
+      <description>用 Manus 重建 Manus：什么变了，什么出了问题，以及我们现在如何工作</description>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How we built a data agent with Manus to help every team make better decisions</title>
+      <link>https://manus.im/zh-cn/blog/how-we-built-a-data-agent</link>
+      <description>How we built a data agent with Manus to help every team make better decisions</description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 成为 Godot Foundation 白金赞助商</title>
+      <link>https://manus.im/zh-cn/blog/manus-joins-godot-foundation</link>
+      <description>Manus 成为 Godot Foundation 白金赞助商</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 2.0 位列 DesignArena 幻灯片排行榜第一</title>
+      <link>https://manus.im/zh-cn/blog/manus-design-arena-slides</link>
+      <description>Manus 2.0 位列 DesignArena 幻灯片排行榜第一</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>他用 Manus 创办了一家公司，并在 16 岁时将其出售</title>
+      <link>https://manus.im/zh-cn/blog/yuvraj-agarwala-digital-twin-company</link>
+      <description>他用 Manus 创办了一家公司，并在 16 岁时将其出售</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 2.0 正式发布</title>
+      <link>https://manus.im/zh-cn/blog/introducing-manus-2-0</link>
+      <description>Manus 2.0 正式发布</description>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
