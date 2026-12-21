@@ -6,12 +6,7 @@
     <description>Latest posts from https://cloud.google.com/blog. follow.is: feedId:76529357699500032+userId:71370844472670208</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 17:41:34 +0000</lastBuildDate>
-    <item>
-      <title>Put chaos on a schedule: Automating fault experiments with Cloud Workflows</title>
-      <link>https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows</link>
-      <description>DevOps &amp; SREPut chaos on a schedule: Automating fault experiments with Cloud WorkflowsBy Deepanshu Kalra • 9-minute read</description>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 23:55:01 +0000</lastBuildDate>
     <item>
       <title>What’s new in PostgreSQL 19, now available in Cloud SQL</title>
       <link>https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql</link>
@@ -36,6 +31,11 @@
       <title>Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud</title>
       <link>https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud</link>
       <description>Hybrid &amp; MulticloudCode behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed CloudBy Muninder Sambi • 9-minute read</description>
+    </item>
+    <item>
+      <title>Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox</title>
+      <link>https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox</link>
+      <description>Hybrid &amp; MulticloudBuild in the cloud, ship behind the air gap: Cloud-speed DevX with GDC SandboxBy Muninder Sambi • 6-minute read</description>
     </item>
     <item>
       <title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
