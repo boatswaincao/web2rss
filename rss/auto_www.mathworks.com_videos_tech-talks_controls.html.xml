@@ -9,7 +9,7 @@
     <link>https://www.mathworks.com/videos/tech-talks/controls.html</link>
     <description>Control systems are found everywhere, from cars and airplanes to hard drives and medical devices.</description>
     <language>en</language>
-    <pubDate>Tue, 22 Dec 2026 22:38:35 -0000</pubDate>
+    <pubDate>Wed, 23 Dec 2026 11:06:04 -0000</pubDate>
     <image>
       <url>https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/favicon.20261202202115524.ico</url>
       <title>MATLAB Tech Talks - Controls - MATLAB &amp; Simulink</title>
@@ -55,7 +55,7 @@ Understanding Bode Plots
 Watch videos (5 videos)
 Using Bode Plots
 Watch videos (5 videos)</description>
-      <guid isPermaLink="false">18w94wd</guid>
+      <guid isPermaLink="false">3zgfjq</guid>
     </item>
     <item>
       <title>Watch other MATLAB Tech Talks</title>
@@ -124,6 +124,6 @@ Watch videos (5 videos)</description>
     </item>
     <generator>html2rss V. 0.41.1 (scrapers: AutoSource::SemanticHtml (14))</generator>
     <ttl>720</ttl>
-    <dc:date>2026-12-22T22:38:35Z</dc:date>
+    <dc:date>2026-12-23T11:06:04Z</dc:date>
   </channel>
 </rss>
