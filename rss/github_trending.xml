@@ -6,7 +6,7 @@
     <description>Latest posts from https://github.com/trending. follow.is: None</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 16:57:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:46:10 +0000</lastBuildDate>
     <item>
       <title>pingdotgg /t3code | TypeScript | N/A</title>
       <link>https://github.com/pingdotgg/t3code</link>
@@ -76,6 +76,11 @@
       <title>ccch1mneyyy /dsh-Go | Dart | N/A</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
+    </item>
+    <item>
+      <title>Thysrael /Horizon | Python | N/A</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <description>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
     </item>
   </channel>
 </rss>
