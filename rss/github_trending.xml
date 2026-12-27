@@ -6,36 +6,26 @@
     <description>Latest posts from https://github.com/trending. follow.is: None</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 09:05:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:26:24 +0000</lastBuildDate>
     <item>
-      <title>agegr /pi-web | TypeScript | N/A</title>
-      <link>https://github.com/agegr/pi-web</link>
-      <description>Web UI for the pi coding agent</description>
+      <title>NVIDIA /warp | Python | N/A</title>
+      <link>https://github.com/NVIDIA/warp</link>
+      <description>A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
     </item>
     <item>
-      <title>opendatalab /MinerU | Python | N/A</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <title>lusor-ai /lusor | TypeScript | N/A</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <description>Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</description>
     </item>
     <item>
-      <title>RxinnotRstar /Rxinns-video-museum | JavaScript | N/A</title>
-      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
-      <description>收录某些奇怪的视频。</description>
+      <title>HeyPuter /everything | JavaScript | N/A</title>
+      <link>https://github.com/HeyPuter/everything</link>
+      <description>We're rebuilding and open-sourcing the world’s software from scratch.</description>
     </item>
     <item>
-      <title>meta /astryx | TypeScript | N/A</title>
-      <link>https://github.com/meta/astryx</link>
-      <description>An open source design system that's fully customizable and agent ready</description>
-    </item>
-    <item>
-      <title>sergebulaev /linkedin-skills | Python | N/A</title>
-      <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <description>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
-    </item>
-    <item>
-      <title>future-agi /future-agi | Python | N/A</title>
-      <link>https://github.com/future-agi/future-agi</link>
-      <description>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
+      <title>openai /whisper | Python | N/A</title>
+      <link>https://github.com/openai/whisper</link>
+      <description>Robust Speech Recognition via Large-Scale Weak Supervision</description>
     </item>
     <item>
       <title>google-gemini /demolab | JavaScript | N/A</title>
@@ -43,19 +33,9 @@
       <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
     </item>
     <item>
-      <title>alibaba /open-code-review | Go | N/A</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-    </item>
-    <item>
-      <title>thesysdev /openui | TypeScript | N/A</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <description>The Open Standard for Generative UI</description>
-    </item>
-    <item>
-      <title>kalil0321 /reverse-api-engineer | Python | N/A</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <title>opendatalab /MinerU | Python | N/A</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
     </item>
     <item>
       <title>google /or-tools | C++ | N/A</title>
@@ -63,9 +43,14 @@
       <description>Google's Operations Research tools:</description>
     </item>
     <item>
-      <title>nextlevelbuilder /ui-ux-pro-max-skill | Python | N/A</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <title>sergebulaev /linkedin-skills | Python | N/A</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <description>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+    </item>
+    <item>
+      <title>Panniantong /Agent-Reach | Python | N/A</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
     </item>
     <item>
       <title>0x0funky /agent-sprite-forge | Python | N/A</title>
