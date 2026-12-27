@@ -6,7 +6,7 @@
     <description>Latest posts from https://github.com/trending. follow.is: None</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 16:26:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:52:16 +0000</lastBuildDate>
     <item>
       <title>NVIDIA /warp | Python | N/A</title>
       <link>https://github.com/NVIDIA/warp</link>
@@ -18,9 +18,19 @@
       <description>Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</description>
     </item>
     <item>
+      <title>agegr /pi-web | TypeScript | N/A</title>
+      <link>https://github.com/agegr/pi-web</link>
+      <description>Web UI for the pi coding agent</description>
+    </item>
+    <item>
       <title>HeyPuter /everything | JavaScript | N/A</title>
       <link>https://github.com/HeyPuter/everything</link>
       <description>We're rebuilding and open-sourcing the world’s software from scratch.</description>
+    </item>
+    <item>
+      <title>yushui2022 /Moltskin-Browser | Python | N/A</title>
+      <link>https://github.com/yushui2022/Moltskin-Browser</link>
+      <description>Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</description>
     </item>
     <item>
       <title>openai /whisper | Python | N/A</title>
