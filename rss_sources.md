@@ -4,6 +4,7 @@
 
 ```text
 https://boatswaincao.github.io/web2rss/rss/auto_kxjst.jiangsu.gov.cn_col_col82540_index.html.xml
+https://boatswaincao.github.io/web2rss/rss/auto_www.jsgjxh.cn_newstype_7.xml
 https://boatswaincao.github.io/web2rss/rss/auto_jshrss.jiangsu.gov.cn_col_col78506_index.html.xml
 https://boatswaincao.github.io/web2rss/rss/auto_terrano.ucsd.edu_jorge_.xml
 https://boatswaincao.github.io/web2rss/rss/auto_www.mathworks.com_videos_tech-talks_controls.html.xml
