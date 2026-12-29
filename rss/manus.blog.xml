@@ -6,7 +6,7 @@
     <description>Latest posts from https://manus.im/zh-cn/blog. follow.is: None</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 08:42:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:54:26 +0000</lastBuildDate>
     <item>
       <title>过去三个月我们所见证的。以及我们对未来的展望。</title>
       <link>https://manus.im/zh-cn/blog/what-we-saw-in-the-past-three-months-and-what-we-see-in-the-future</link>
@@ -522,6 +522,12 @@
       <link>https://manus.im/zh-cn/blog/yuvraj-agarwala-digital-twin-company</link>
       <description>他用 Manus 创办了一家公司，并在 16 岁时将其出售</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manus 如何跨任务评估模型</title>
+      <link>https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks</link>
+      <description>Manus 如何跨任务评估模型</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Manus 2.0 正式发布</title>
