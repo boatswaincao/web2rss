@@ -6,311 +6,203 @@
   xmlns:trackback="http://madskills.com/public/xml/rss/module/trackback/">
   <channel>
     <title>Jorge Cortes&#39; webpage</title>
-    <link>http://terrano.ucsd.edu/jorge/publications/index.html</link>
-    <description>Latest items from http://terrano.ucsd.edu/jorge/publications/index.html</description>
-    <pubDate>Sat, 14 Nov 2026 19:24:28 -0000</pubDate>
+    <link>http://terrano.ucsd.edu/jorge/extras/oldnews.html</link>
+    <description>Latest items from http://terrano.ucsd.edu/jorge/extras/oldnews.html</description>
+    <pubDate>Sun, 27 Dec 2026 23:31:10 -0000</pubDate>
     <item>
-      <title>Construction of universal safe stabilizing formulas with weighted centroid methodology</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp234.html</link>
-      <description>P. Ong, M. H. Cohen, A. D. Ames, J. Cortés IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">1xmethj</guid>
+      <title>&quot;Temporal forward-backward consistency, not residual error, measures the prediction accuracy of extended dynamic mode decomposition&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/extras/publications/jp/jp166.html</link>
+      <guid isPermaLink="false">41n7mt</guid>
     </item>
     <item>
-      <title>Constructive safety for second-order systems and application to autonomous robot navigation in unknown environments</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp233.html</link>
-      <description>M. Amani, M. Alyaseen, Z. Dai, B. Lee, J. Cortés, N. Atanasov IEEE Robotics and Automation Letters, submitted</description>
-      <guid isPermaLink="false">f5wxvb</guid>
+      <title>certifying stability of reinforcement learning policies using generalized Lyapunov functions</title>
+      <link>http://terrano.ucsd.edu/jorge/extras/publications/cp/cp203.html</link>
+      <guid isPermaLink="false">1vl8pqd</guid>
     </item>
     <item>
-      <title>Learning infinite context windows in recurrent architectures via spatial neural computing</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp232.html</link>
-      <description>A. Salvador-Pomarol, A. N. Montanari, E. K. Miller, A. E. Motter, J. Cortés Transactions on Machine Learning Research, submitted</description>
-      <guid isPermaLink="false">pqjozg</guid>
+      <title>anytime safe reinforcement</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/cp/cp192.html</link>
+      <guid isPermaLink="false">1d641oc</guid>
     </item>
     <item>
-      <title>Nonparametric transition kernel estimation for Markov chains from single trajectory data</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp231.html</link>
-      <description>B. Hwang, J. Cortés, S. Martínez IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">1qtq6zl</guid>
+      <title>&quot;Time-varying optimization of LTI systems via projected primal-dual gradient flows&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp143.html</link>
+      <guid isPermaLink="false">3vqtjw</guid>
     </item>
     <item>
-      <title>A unified perspective on conformal prediction and Wasserstein distributionally robust optimization for uncertainty quantification</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp230.html</link>
-      <description>K. Long, Y. Zhao, P. Mestres, L. Lindemann, N. Atanasov, J . Cortés Annual Reviews in Control, submitted</description>
-      <guid isPermaLink="false">11qt57u</guid>
+      <title>Data-Driven System Analysis Using the Koopman Operator: Eigenfunctions, Invariant Subspaces, and Accuracy Bounds</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-MasihHaseli-22.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-MasihHaseli-22.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">1x7xa3g</guid>
     </item>
     <item>
-      <title>Joint individual and cooperative Q-learning for multi-agent systems</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp229.html</link>
-      <description>S. Addams, J. Cortés Robotics and Autonomous Systems, submitted</description>
-      <guid isPermaLink="false">1s0yv04</guid>
+      <title>&quot;Tutorial on dynamic average consensus: the problem, its applications, and the algorithms&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp111.html</link>
+      <guid isPermaLink="false">337ipn</guid>
     </item>
     <item>
-      <title>Competition, stability, and functionality in excitatory-inhibitory neural circuits</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp228.html</link>
-      <description>S. Betteti, W. Retnaraj, A. Davydov, J. Cortés, F. Bullo Proceedings of the National Academy of Sciences, submitted</description>
-      <guid isPermaLink="false">130u98f</guid>
+      <title>Uniting and Balancing Control Objectives: Safety, Stability, Smoothness, and Resource Conservation</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-PioOng-21.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-PioOng-21.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">16gr3gn</guid>
     </item>
     <item>
-      <title>Subspace prunning via principal vectors for accurate Koopman-based approximations</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp227.html</link>
-      <description>D. Shah, J. Cortés IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">19tol79</guid>
+      <title>Constrained Network Optimization: Algorithms, and Applications in Frequency Regulation</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-PriyankSrivastava-21.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-PriyankSrivastava-21.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">1yxopw8</guid>
     </item>
     <item>
-      <title>Reachability-based design optimization for aircraft maneuverability</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp226.html</link>
-      <description>S. Nguyen, N. Orndorff, J. Cortés, B. Kramer AIAA Journal, submitted</description>
-      <guid isPermaLink="false">1li9qn2</guid>
+      <title>&quot;Data-driven approximation of Koopman-invariant subspaces with tunable accuracy&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/cp/cp154.html</link>
+      <guid isPermaLink="false">igodvp</guid>
     </item>
     <item>
-      <title>On the existence of Koopman linear embeddings for controlled nonlinear systems</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp225.html</link>
-      <description>X. Shang, M. Haseli, J. Cortés, Y. Zheng IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">vlzcub</guid>
+      <title>Jacobs School of Engineering</title>
+      <link>https://jacobsschool.ucsd.edu/news/release?id=3147</link>
+      <guid isPermaLink="false">qizfq6</guid>
     </item>
     <item>
-      <title>Safe feedback optimization through control barrier functions</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp224.html</link>
-      <description>G. Delimpaltadakis, P. Mestres, J. Cortés, W. P. M. H. Heemels IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">7n0nt4</guid>
+      <title>Model-Based Reinforcement Learning for Cooperative Multi-Agent Planning: Exploiting Hierarchies, Bias, and Temporal Sampling</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-AaronMa-20.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-AaronMa-20.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">if5rid</guid>
     </item>
     <item>
-      <title>Visibility in polygonal environments with holes: finding best spots for hiding and surveillance</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp223.html</link>
-      <description>N. Banzal, J. Cortés, S. Martínez SIAM Journal on Control and Optimization, submitted</description>
-      <guid isPermaLink="false">1nv7prs</guid>
+      <title>&quot;Differentially private distributed convex optimization via functional perturbation&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp088.html</link>
+      <guid isPermaLink="false">1rou97p</guid>
     </item>
     <item>
-      <title>Distributed time-varying coverage control via singular perturbations</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp222.html</link>
-      <description>B. Bao, J. Cortés, S. Martínez IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">1gmdawj</guid>
+      <title>Transient Frequency Analysis and Distributed Synthesis for Power Networks</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-YifuZhang-19.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-YifuZhang-19.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">1qft5hj</guid>
     </item>
     <item>
-      <title>Real-time distributed voltage regulation of the UCSD microgrid using the DERConnect testbed</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp221.html</link>
-      <description>S. A. Sadat, B. Hwang, K. Murakami, J. Kleissl, J. Cortés, S. Martínez IEEE Transactions on Smart Grid, submitted</description>
-      <guid isPermaLink="false">ubzqm</guid>
+      <title>Networked Dynamical Systems: Privacy, Control, and Cognition</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-ErfanNozari-19.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-ErfanNozari-19.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">4eiq5i</guid>
     </item>
     <item>
-      <title>Two roads to Koopman operator theory for control: infinite input sequences and operator families</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp220.html</link>
-      <description>M. Haseli, I. Mezić, J. Cortés IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">t91c6d</guid>
+      <title>&quot;Selective recruitment in hierarchical complex dynamical networks with linear-threshold rate dynamics&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/cp/cp132.html</link>
+      <guid isPermaLink="false">1l9xhpb</guid>
     </item>
     <item>
-      <title>Universal formulas for safe control and their neural network approximations</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp219.html</link>
-      <description>P. Mestres, J. Cortés, E. D. Sontag Systems &amp;amp; Control Letters 215 (2026) 106480</description>
-      <guid isPermaLink="false">8ctp7o</guid>
+      <title>&quot;Stability analysis of complex networks with linear-threshold rate dynamics&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/cp/cp122.html</link>
+      <guid isPermaLink="false">d1uxe8</guid>
     </item>
     <item>
-      <title>Constrained variational inference via safe particle flow</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp218.html</link>
-      <description>Y. Yi, J. Cortés, N. Atanasov IEEE Control Systems Letters 9 (2025), 2579-2584</description>
-      <guid isPermaLink="false">wbe7cf</guid>
+      <title>Coordination and Competition in Optimal Dispatch: Distributed Algorithms, Saddle-Point Dynamics, and Iterative Bidding</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-AshishCherukuri-17.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-AshishCherukuri-17.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">1t56h1x</guid>
     </item>
     <item>
-      <title>Off-policy reinforcement learning with anytime safety guarantees via robust safe gradient flow</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp217.html</link>
-      <description>P. Mestres, A. Marzabal, J. Cortés IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">q2rmbp</guid>
+      <title>Contextual Robotics Forum</title>
+      <link>http://roboticsforum.ucsd.edu/</link>
+      <guid isPermaLink="false">16xvq2z</guid>
     </item>
     <item>
-      <title>Learning to pursue AC optimal power flow solutions with feasibility guarantees</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp216.html</link>
-      <description>D. Ajeyemi, Y. Chen, A. Colot, J. Cortés, E. Dall&#39;Anese IEEE Open Journal of Control Systems 5 (2026), 211-226</description>
-      <guid isPermaLink="false">ffkolq</guid>
+      <title>&quot;Undergraduates find a future in robotics lab over summer&quot;</title>
+      <link>http://www.jacobsschool.ucsd.edu/news/news_releases/release.sfe?id=1810</link>
+      <guid isPermaLink="false">iyzilj</guid>
     </item>
     <item>
-      <title>Data-driven stabilization of unknown linear-threshold network dynamics</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp214.html</link>
-      <description>X. Wang, D. Duong-Tran, J. Cortés IEEE Transactions on Automatic Control, submitted</description>
-      <guid isPermaLink="false">1r2qejc</guid>
+      <title>Distributed Algorithms for Convex Optimization: Noisy Channels, Online Computation, Nuclear Norm Regularization, and Separable Constraints</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-DavidMateos-15.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-DavidMateos-15.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">a167uo</guid>
     </item>
     <item>
-      <title>Stability constrained voltage control in distribution grids with arbitrary communication infrastructure</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp213.html</link>
-      <description>Z. Yuan, J. Feng, Y. Shi, J. Cortés IEEE Transactions on Smart Grid 17 (1) (2026), 351-362</description>
-      <guid isPermaLink="false">d2pk88</guid>
+      <title>&quot;Robert E. Skelton Systems and Control Dissertation Award&#39;&#39;</title>
+      <link>http://mae.ucsd.edu/node/509</link>
+      <guid isPermaLink="false">14folbz</guid>
     </item>
     <item>
-      <title>Multi-agent Q-learning via best choice dynamics</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp211.html</link>
-      <description>S. Addams, J. Cortés IEEE Access 13 (2025), 172736-172747</description>
-      <guid isPermaLink="false">1xvhu7y</guid>
+      <title>&quot;Asymptotic stability of saddle points under the saddle-point dynamics&quot;</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/cp/cp85.html</link>
+      <guid isPermaLink="false">kwnrlv</guid>
     </item>
     <item>
-      <title>Controller design for bilinear neural feedback loops</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp210.html</link>
-      <description>D. Shah, J. Cortés IEEE Control Systems Letters 9 (2025), 1712-1717</description>
-      <guid isPermaLink="false">14f8m7p</guid>
+      <title>Robust Distributed Control of Networked Systems with Linear Programming Objectives</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-DeanRichert-14.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-DeanRichert-14.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">y6glrd</guid>
     </item>
     <item>
-      <title>Safe control of second-order systems with linear positional constraints</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp209.html</link>
-      <description>M. Alyaseen, N. Atanasov, J. Cortés IEEE Control Systems Letters 9 (2025), 1279-1284</description>
-      <guid isPermaLink="false">1yvuobv</guid>
+      <title>Distributed Cooperation for Robust Estimation</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-MikeOuimet-13.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-MikeOuimet-13.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">5ojvry</guid>
     </item>
     <item>
-      <title>Control barrier function-based safety filters: characterization of undesired equilibria, unbounded trajectories, and limit cycles</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp208.html</link>
-      <description>P. Mestres, Y. Chen, E. Dall&#39;Anese, J. Cortés Journal of Nonlinear Science 36 (2026), 41</description>
-      <guid isPermaLink="false">15dfi74</guid>
+      <title>Distributed Triggered Control of Networked Cyber-Physical Systems</title>
+      <link>http://terrano.ucsd.edu/jorge/group/data/PhDThesis-CameronNowzari-13.pdf</link>
+      <enclosure url="http://terrano.ucsd.edu/jorge/group/data/PhDThesis-CameronNowzari-13.pdf"
+        length="0"
+        type="application/pdf"/>
+      <guid isPermaLink="false">1tofp5p</guid>
     </item>
     <item>
-      <title>Safety-critical control of discontinuous systems with nonsmooth safe sets</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp207.html</link>
-      <description>M. Alyaseen, N. Atanasov, J. Cortés Automatica 185 (2026), 112780</description>
-      <guid isPermaLink="false">1gc3m2y</guid>
+      <title>robust distributed online convex optimization</title>
+      <link>http://terrano.ucsd.edu/jorge/projects/index.html</link>
+      <guid isPermaLink="false">ay19q0</guid>
     </item>
     <item>
-      <title>Information structures for distributed k-dimensional agreement</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp206.html</link>
-      <description>G. Bianchin, M. Vaquero, J. Cortés, E. Dall&#39;Anese Automatica 185 (2026), 112753</description>
-      <guid isPermaLink="false">1nncla9</guid>
+      <title>Self-triggered coordination of robotic networks for optimal deployment</title>
+      <link>http://terrano.ucsd.edu/jorge/publications/cp/cp54.html</link>
+      <guid isPermaLink="false">jzwhnp</guid>
     </item>
     <item>
-      <title>Safe and dynamically-feasible motion planning using control Lyapunov and barrier functions</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp205.html</link>
-      <description>P. Mestres, C. Nieto-Granda, J. Cortés IEEE Transactions on Robotics 41 (2025), 6440-6459</description>
-      <guid isPermaLink="false">sy680s</guid>
+      <title>Ocean Robot Swarms</title>
+      <link>http://terrano.ucsd.edu/jorge/extras/NAE-Engineering-Innovation-ocean-robots.mp3</link>
+      <description>&lt;audio controls preload=&quot;none&quot; referrerpolicy=&quot;no-referrer&quot; crossorigin=&quot;anonymous&quot;&gt;&lt;source src=&quot;http://terrano.ucsd.edu/jorge/extras/NAE-Engineering-Innovation-ocean-robots.mp3&quot; type=&quot;audio/mpeg&quot;&gt;&lt;/audio&gt;</description>
+      <enclosure url="http://terrano.ucsd.edu/jorge/extras/NAE-Engineering-Innovation-ocean-robots.mp3"
+        length="0"
+        type="audio/mpeg"/>
+      <guid isPermaLink="false">147684b</guid>
     </item>
     <item>
-      <title>Willems&#39; fundamental lemma for nonlinear systems with Koopman linear embedding</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp204.html</link>
-      <description>X. Shang, J. Cortés, Y. Zheng IEEE Control Systems Letters 8 (2025), 3135-3140</description>
-      <guid isPermaLink="false">lvfx3</guid>
+      <title>Nonsmooth coordination and geometric optimization via distributed dynamical systems</title>
+      <link>http://terrano.ucsd.edu/jorge/extras/publications/jp/jp44.html</link>
+      <guid isPermaLink="false">vvw0g1</guid>
     </item>
     <item>
-      <title>Independence of closed-loop equilibria and stability from the choice of control barrier function for a given safe set</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp203.html</link>
-      <description>Y. Chen, P. Mestres, J. Cortés, E. Dall&#39;Anese Automatica 191 (2026), 113105</description>
-      <guid isPermaLink="false">1lahfc7</guid>
+      <title>Motion coordination with distributed information</title>
+      <link>http://terrano.ucsd.edu/jorge/extras/publications/jp/jp31.html</link>
+      <guid isPermaLink="false">f5ipt7</guid>
     </item>
     <item>
-      <title>Recursive forward-backward EDMD: guaranteed algebraic search for Koopman invariant subspaces</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp202.html</link>
-      <description>M. Haseli, J. Cortés IEEE Access 13 (2025), 61006-61025</description>
-      <guid isPermaLink="false">19jc3ak</guid>
+      <title>IEEE CSS Technical Committee on Manufacturing Automation and Robotic Control</title>
+      <link>http://terrano.ucsd.edu/jorge/marc/index.html</link>
+      <guid isPermaLink="false">1dr2s7o</guid>
     </item>
-    <item>
-      <title>Safe event-triggered Gaussian process learning for barrier-constrained control</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp201.html</link>
-      <description>A. Lederer, A. Begzadić, S. Hirche, J. Cortés, S. Herbert IEEE Transactions on Automatic Control 71 (9) (2026), 6179-6186</description>
-      <guid isPermaLink="false">7emx69</guid>
-    </item>
-    <item>
-      <title>Converse theorems for certificates of safety and stability</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp199.html</link>
-      <description>P. Mestres, J. Cortés IEEE Transactions on Automatic Control 70 (12) (2025), 8016-8028</description>
-      <guid isPermaLink="false">11qu0nx</guid>
-    </item>
-    <item>
-      <title>Sensor-based distributionally robust control for safe robot navigation in dynamic environments</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp198.html</link>
-      <description>K. Long, Y. Yi, Z. Dai, S. Herbert, J. Cortés, N. Atanasov International Journal of Robotics Research 45 (2) (2026), 328-351</description>
-      <guid isPermaLink="false">1qto9li</guid>
-    </item>
-    <item>
-      <title>Online event-triggered switching for frequency control in power grids with variable inertia</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp197.html</link>
-      <description>J. Feng, W. Cui, J. Cortés, Y. Shi IEEE Transactions on Power Systems 40 (4) (2025), 3347-3360</description>
-      <guid isPermaLink="false">1kl1jwc</guid>
-    </item>
-    <item>
-      <title>Distributionally robust policy and Lyapunov-certificate learning</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp196.html</link>
-      <description>K. Long, J. Cortés, N. Atanasov IEEE Open Journal of Control Systems (3) (2024), 375-388</description>
-      <guid isPermaLink="false">18tl4tz</guid>
-    </item>
-    <item>
-      <title>Control of linear-threshold brain networks via reservoir computing</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp195.html</link>
-      <description>M. McCreesh, J. Cortés IEEE Open Journal of Control Systems 3 (2024), 325-341</description>
-      <guid isPermaLink="false">8n43fu</guid>
-    </item>
-    <item>
-      <title>Continuous approximations of projected dynamical systems via control barrier functions</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp194.html</link>
-      <description>G. Delimpaltadakis, J. Cortés, W. P. M. H. Heemels IEEE Transactions on Automatic Control 70 (1) (2025), 681-688</description>
-      <guid isPermaLink="false">wj7kf5</guid>
-    </item>
-    <item>
-      <title>Distributed safe navigation of multi-agent systems using control barrier function-based controllers</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp193.html</link>
-      <description>P. Mestres, C. Nieto-Granda, J. Cortés IEEE Robotics and Automation Letters 9 (7) (2024), 6760-6767</description>
-      <guid isPermaLink="false">1fccz2p</guid>
-    </item>
-    <item>
-      <title>Optimal power flow pursuit via feedback-based safe gradient flow</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp192.html</link>
-      <description>A. Colot, Y. Chen, B. Cornélusse, J. Cortés, E. Dall&#39;Anese IEEE Transactions on Control Systems Technology 33 (2) (2025), 658-670</description>
-      <guid isPermaLink="false">1mnx1ay</guid>
-    </item>
-    <item>
-      <title>The geometry behind invariance proximity: tight error bounds for Koopman-based approximations</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp191.html</link>
-      <description>M. Haseli, J. Cortés Asian Journal of Control, submitted</description>
-      <guid isPermaLink="false">ugc1dz</guid>
-    </item>
-    <item>
-      <title>Anytime solvers for variational inequalities: the (recursive) safe monotone flows</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp188.html</link>
-      <description>A. Allibhoy, J. Cortés Automatica 177 (2025), 112287</description>
-      <guid isPermaLink="false">ub3yx</guid>
-    </item>
-    <item>
-      <title>Feasibility analysis and regularity characterization of distributionally robust safe stabilizing controllers</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp187.html</link>
-      <description>P. Mestres, K. Long, N. Atanasov, J. Cortés IEEE Control Systems Letters 8 (2024), 91-96</description>
-      <guid isPermaLink="false">bszcmr</guid>
-    </item>
-    <item>
-      <title>Performance-barrier-based event-triggered boundary control of a class of reaction-diffusion PDEs</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp186.html</link>
-      <description>B. Rathnayake, M. Diagne, J. Cortés, M. Krstic Automatica 174 (2025), 112181</description>
-      <guid isPermaLink="false">i0l248</guid>
-    </item>
-    <item>
-      <title>Online regulation of dynamical systems to solutions of constrained optimization problems</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp184.html</link>
-      <description>Y. Chen, L. Cothren, J. Cortés, E. Dall&#39;Anese IEEE Control Systems Letters 7 (2023), 3789-3794</description>
-      <guid isPermaLink="false">153qpny</guid>
-    </item>
-    <item>
-      <title>Learning decentralized frequency controllers for energy storage systems</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp183.html</link>
-      <description>Z. Sun, Z. Yuan, C. Zhao, J. Cortés IEEE Control Systems Letters 7 (2023), 3459-3464</description>
-      <guid isPermaLink="false">ojcxy6</guid>
-    </item>
-    <item>
-      <title>Symmetry preservation in Hamiltonian systems: simulation and learning</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp182.html</link>
-      <description>M. Vaquero, J. Cortés, D. Martín de Diego Journal of Nonlinear Science (34) (2024), 115</description>
-      <guid isPermaLink="false">dvuys5</guid>
-    </item>
-    <item>
-      <title>Efficient reconstruction of neural mass dynamics modeled by linear-threshold networks</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp181.html</link>
-      <description>X. Wang, J. Cortés IEEE Transactions on Automatic Control 70 (5) (2025), 2843-2858</description>
-      <guid isPermaLink="false">130v51k</guid>
-    </item>
-    <item>
-      <title>Modeling nonlinear control systems via Koopman control family: universal forms and subspace invariance proximity</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp180.html</link>
-      <description>M. Haseli, J. Cortés Automatica 185 (2026), 112722</description>
-      <guid isPermaLink="false">1s0wx6r</guid>
-    </item>
-    <item>
-      <title>Data-driven distributed spectrum estimation for linear time-invariant systems</title>
-      <link>http://terrano.ucsd.edu/jorge/publications/jp/jp178.html</link>
-      <description>S. Liu, J. Cortés, S. Martínez IEEE Transactions on Control of Network Systems 12 (1) (2025), 1125-1136</description>
-      <guid isPermaLink="false">1ccssy3</guid>
-    </item>
-    <generator>html2rss V. 0.41.3 (scrapers: AutoSource::SemanticHtml (50))</generator>
+    <generator>html2rss V. 0.41.3 (scrapers: AutoSource::Html (31))</generator>
     <ttl>360</ttl>
-    <dc:date>2026-11-14T19:24:28Z</dc:date>
+    <dc:date>2026-12-27T23:31:10Z</dc:date>
   </channel>
 </rss>
