@@ -14,4 +14,5 @@ https://boatswaincao.github.io/web2rss/rss/auto_kjcyc.usts.edu.cn_cxyhz_qjsxq.ht
 https://boatswaincao.github.io/web2rss/rss/auto_kjcyc.usts.edu.cn_index_xwdt.htm.xml
 https://boatswaincao.github.io/web2rss/rss/auto_jwch.usts.edu.cn_index_xsdt.htm.xml
 https://boatswaincao.github.io/web2rss/rss/auto_blog.sciencenet.cn_home.php_mod_space_uid_45_do_blog_view_me_from_space.xml
+https://boatswaincao.github.io/web2rss/rss/auto_rsc.jsou.edu.cn_zpggfb_list.htm.xml
 ```
